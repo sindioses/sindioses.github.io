@@ -37,8 +37,8 @@ def collect_posts(
                 counts.add(outcome)
                 if outcome != "skipped":
                     pending += 1
-                    published = info.created_time.isoformat() if info.created_time is not None else "fecha desconocida"
-                    print(f"Guardado post {info.id} ({published})")
+                    published = info.created_time.isoformat(sep=" ") if info.created_time is not None else "fecha desconocida"
+                    print(f"Guardado post {info.id!r} ({published}) - {outcome})")
                     if pending == BATCH_COMMIT_ITEMS:
                         connection.commit()
                         pending = 0

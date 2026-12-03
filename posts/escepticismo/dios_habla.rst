@@ -1,0 +1,45 @@
+.. author: Iván Gonzáles Mairena
+.. title: ¿"Dios" habla con los humanos, o el cerebro les juega una mala pasada? ¿O será que esos "profetas" nos vieron la cara de tontos?
+.. date: 2026-11-05 11:46:06+00:00
+.. category: Escepticismo
+.. type: escep
+.. link: https://www.facebook.com/1581235977384472/posts/1582952740546129
+.. description: ¿Cuántas veces nos han dicho que "Dios", un ángel o un ser de luz se apareció a determinado "profeta", o se le reveló en sueños, y de eso surgió una religión? Eso ocurrió con Zaratustra (fundador del zoroastrismo), Moisés (patriarca del judaísmo, cristianismo e islam), Mahoma (fundador del islam), Joseph Smith (fundador del mormonismo), Ellen G. White (fundadora de la Iglesia Adventista del Séptimo Día), Mary Baker Eddy (fundadora de la Ciencia Cristiana), Sun Myung Moon (fundador de la Iglesia de la Unificación), y quién sabe cuántos más. ¡Algo tan simple como eso, y la gente les creyó! Pablo de Tarso, autor de casi la cuarta parte del Nuevo Testamento, dijo haber visto y escuchado a Jesús ({{% biblia "1 Corintios 9:1" DHH %}}). ¿Cómo reconoció que era él, si en vida nunca lo vio ni escuchó su voz, ni tenía de él ninguna foto o video?
+
+
+.. class:: primera
+
+¿Cuántas veces nos han dicho que "Dios", un ángel o un ser de luz se apareció a determinado "profeta", o se le reveló en sueños, y de eso surgió una religión? Eso ocurrió con Zaratustra (fundador del zoroastrismo), Moisés (patriarca del judaísmo, cristianismo e islam), Mahoma (fundador del islam), Joseph Smith (fundador del mormonismo), Ellen G. White (fundadora de la Iglesia Adventista del Séptimo Día), Mary Baker Eddy (fundadora de la Ciencia Cristiana), Sun Myung Moon (fundador de la Iglesia de la Unificación), y quién sabe cuántos más. ¡Algo tan simple como eso, y la gente les creyó! Pablo de Tarso, autor de casi la cuarta parte del Nuevo Testamento, dijo haber visto y escuchado a Jesús ({{% biblia "1 Corintios 9:1" DHH %}}). ¿Cómo reconoció que era él, si en vida nunca lo vio ni escuchó su voz, ni tenía de él ninguna foto o video?
+
+..  thumbnail:: dios_habla.jpg
+    :class: align-right
+
+
+¿Sucedería lo mismo ahora en nuestros tiempos? Analicemos tres posibilidades: una persona te asegura que escuchó la voz de un ser invisible que le ordenó fundar una religión; otra te jura haber visto un ángel que le transmitió un mensaje para toda la humanidad, y una otra te afirma que "Dios" le habla personalmente encomendándole una misión para todos los humanos. ¿Pensarías que esas personas han tenido realmente una experiencia sobrenatural? ¿O considerarías la posibilidad de que experimentaron alucinaciones? O más aún: ¿considerarías la posibilidad de que te están viendo la cara de tonto?
+
+Curiosamente, cuando experiencias de este tipo forman parte de relatos fundacionales de religiones, millones de personas las aceptan de inmediato como revelaciones divinas. Sin dudarlo. Pero cuando alguien afirma hoy que ha experimentado lo mismo, se reacciona con más desconfianza. ¿Por qué una supuesta voz sobrenatural del pasado es considerada sagrada, mientras que una experiencia similar en el presente es motivo de suspicacia o de sospecha de trastorno psiquiátrico?
+
+La Biblia narra cómo Moisés escuchó la voz de "Dios" desde una zarza ardiente, y nadie más estuvo allí; mientras que Pablo, quien nunca conoció personalmente a Jesús, aseguró haberlo visto y escuchado después de muerto. Y miles de millones no lo dudan. De igual forma, cuando Mahoma aseguró recibir revelaciones divinas a través del ángel Gabriel, tampoco hubo testigos. Y hoy estos relatos son el fundamento de poderosas religiones.
+
+Pero si partimos del hecho de que no hay evidencias contundentes ni razones objetivas para aceptar la existencia de ningún evento o ser sobrenatural, sólo nos quedan dos alternativas: o estos personajes se inventaron esos relatos para manipular a la gente, o experimentaron alucinaciones visuales y auditivas. Supongamos que no actuaron con deshonestidad. El cerebro humano ciertamente no es infalible, y puede producir percepciones, recuerdos y convicciones que no corresponden con acontecimientos reales. Y personas que no han superado el pensamiento mágico-supersticioso, y que viven inmersas en una fe religiosa, pueden concluir que recibieron un mensaje divino, cuando quizás lo que tienen es un trastorno mental.
+
+La psiquiatría reconoce las alucinaciones auditivas y visuales como posibles manifestaciones de diversos trastornos y condiciones médicas. Principalmente en la esquizofrenia, las personas suelen escuchar voces que parecen proceder de otras entidades, las cuales pueden atribuir a "Dios", ángeles, demonios u otras "presencias sobrenaturales". Por lo que, si tales personas sinceramente tuvieron esas experiencias, tenemos que concluir que padecían de esquizofrenia o de otros trastornos psiquiátricos, enfermedades neurológicas, alteraciones del sueño, intoxicaciones u otras condiciones médicas que también producen alucinaciones. La única forma de confirmarlo sería mediante un diagnóstico profesional, que requiere de una evaluación que considera el conjunto de los síntomas, su duración, el contexto y otras posibles explicaciones.
+
+Sin embargo, ¿cómo podemos saber ahora si los fundadores religiosos efectivamente escucharon una voz dentro de su cabeza o vieron algo inexistente, o se lo inventaron todo?
+
+Pero hay otro fenómeno relacionado, que también enfoca nuestra atención sobre los fundadores religiosos: el tema de las creencias delirantes de identidad o grandeza. Resulta que ciertas personas con episodios psicóticos pueden convencerse de que son una divinidad o un profeta elegido por "Dios", y también de eso puede surgir una religión. Incluso en la actualidad hay personas que de pronto afirman ser Jesucristo, un profeta o un personaje bíblico. Un ejemplo es el llamado "síndrome de Jerusalén", enfermedad psíquica que afecta a ciertos turistas o habitantes de esa ciudad, que de pronto se identifican con un personaje bíblico y actúan como tal. Pero se trata de una alteración psicológica o psicótica relacionada con la intensa significación religiosa que esa ciudad tiene para ellos. Sin embargo, eso no significa que la persona padezca necesariamente esquizofrenia.
+
+Cabe entonces plantearse la pregunta: si alguien de nuestra época asegura ser Jesucristo o Moisés, ¿aceptas de inmediato lo que dice, o piensas que necesita una evaluación profesional? ¿O acaso lo consideras de inmediato como un impostor? ¿Y por qué con los personajes bíblicos originales no se experimenta ninguna duda de ese tipo? ¿Por qué aplicar criterios distintos a experiencias semejantes, sólo porque unas aparecen en textos antiguos y otras ocurren en nuestros días?
+
+Lamentablemente, los estados psicóticos asociados con las creencias religiosas, pueden llegar también a situaciones extremas y trágicas, como los casos documentados de progenitores que le han quitado la vida a sus propios hijos o intentado hacerlo, convencidos de cumplir una misión divina, o para "combatir a Satanás", o para protegerlos de una supuesta condenación. Casos motivados por una creencia religiosa en que la persona considera que una supuesta orden divina está por encima de la vida humana, tal como habría ocurrido con Abraham ({{% biblia "Génesis 22:1-19" DHH %}}). Y hay casos como el del pastor Paul Mackenzie Ntheng, de Kenia, fundador de la Iglesia Internacional de la Buena Nueva, quien convenció a sus seguidores a internarse en el bosque de Shakahola para ayunar hasta morir, con la promesa de que así "conocerían a Jesús" antes del fin del mundo. Esto salió a la luz a principios de 2023, cuando se encontraron sobrevivientes demacrados y se exhumaron más de 400 cadáveres.
+
+¿Por qué será que a veces hay un borde tan sutil entre el fanatismo religioso y los casos psicóticos graves? Veamos qué opinan los expertos: «Una característica común en los pacientes de esquizofrenia es un tipo de creencia religiosa que muchos médicos consideran delirante, como la creencia de que son seres divinos o profetas, que Dios les está hablando, que están poseídos por demonios, etc.» [1]_
+
+Y tener «una experiencia religiosa intensa puede desencadenar un episodio psicótico en aquellos que son vulnerables a ello, porque la religión a menudo requiere que el creyente suspenda su idea habitual de lo que es posible e imposible. Esto podría conducir a un episodio psicótico debido al cambio en el pensamiento realista; un enfermo puede creer que él mismo es una deidad religiosa o mesías, o que Dios está hablando con él mismo.» [1]_
+
+En fin, la historia está llena de personas que afirman haber visto, escuchado o recibido mensajes sobrenaturales, y quizás nunca sabremos si esas personas eran sinceras y realmente tuvieron alucinaciones visuales y auditivas, o si se lo inventaron todo. Pero el hecho de que una creencia sea antigua, multitudinaria o considerada "sagrada", no significa que sea verdadera.
+
+[Godless Freeman]
+
+.. [1] https://es.wikipedia.org/wiki/Religi%C3%B3n_y_esquizofrenia
+

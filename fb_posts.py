@@ -1,6 +1,7 @@
 """Recopilar publicaciones de Facebook en la base local de Sin Dioses."""
 
 import json
+import locale
 import sqlite3
 import sys
 from datetime import date, datetime
@@ -26,6 +27,9 @@ from fb_posts_lib.token_status import inspect_token
 from fb_posts_lib.transport import GraphTransport
 
 LogLevelOption = Annotated[LogLevelName, Parameter(alias="-L", env_var="LOGURU_LEVEL")]
+
+
+locale.setlocale(locale.LC_ALL, "es")
 
 
 app = App(
@@ -153,7 +157,7 @@ def collect(
     initial = stored_latest(path, page_id) if initial_date == "latest" else initial_date
     period = resolve_period(initial, final_date, now)
     source = facebook(page_id, api_version)
-    print(f"Desde {period.start.isoformat()} hasta {period.end.isoformat()} (límite final exclusivo).")
+    print(f"Desde {period.start:%c} hasta {period.end:%c} (límite final exclusivo).")
     counts = Counts()
     try:
         with open_database(path) as connection:
@@ -219,11 +223,12 @@ def gen(
                         logger.debug("Grabada imagen {}", image_fn)
 
                 post_info = post_format(post["message"], image_name)
+                created = post["created_time"]
                 outfile.write_text(
                     POST_TEMPLATE.format(
                         author=post["author"],
                         title=post_info.title,
-                        date=post["created_time"],
+                        date=created,
                         type=post["category"].lower(),
                         category=cats[categ]["name"],
                         description=post_info.description,
@@ -232,7 +237,7 @@ def gen(
                     ),
                     encoding="utf-8",
                 )
-                logger.info("Grabado {}", outfile)
+                print(f"Grabado {outfile} ({created:%Y-%m-%d %H:%M:%S %z})")
 
     except (sqlite3.Error, OSError) as err:
         logger.error("{}", err)

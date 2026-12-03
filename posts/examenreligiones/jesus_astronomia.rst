@@ -1,0 +1,40 @@
+.. author: Iván Gonzáles Mairena
+.. title: Los conocimientos astronómicos de Jesús
+.. date: 2026-11-11 11:50:07+00:00
+.. category: Examinando las religiones
+.. type: exrel
+.. link: https://www.facebook.com/1581235977384472/posts/1590049279836475
+.. description: Lejos, demasiado lejos estaban los redactores de la Biblia de vislumbrar los conocimientos astronómicos actuales: quásares, púlsares, supernovas, supergigantes rojas, enanas blancas, galaxias lejanas, estrellas de neutrones, agujeros negros, materia oscura, exoplanetas, fluctuaciones cuánticas… Ninguno de estos conocimientos ha sido obtenido por "inspiración divina", ni aportado por ningún libro sagrado. Son descubrimientos obtenidos mediante observación, matemáticas, instrumentos y experimentación. Algo que nunca hubiera sido posible sin liberarnos del pensamiento mágico-religioso para dar paso al pensamiento crítico.
+
+
+.. class:: primera
+
+Lejos, demasiado lejos estaban los redactores de la Biblia de vislumbrar los conocimientos astronómicos actuales: quásares, púlsares, supernovas, supergigantes rojas, enanas blancas, galaxias lejanas, estrellas de neutrones, agujeros negros, materia oscura, exoplanetas, fluctuaciones cuánticas… Ninguno de estos conocimientos ha sido obtenido por "inspiración divina", ni aportado por ningún libro sagrado. Son descubrimientos obtenidos mediante observación, matemáticas, instrumentos y experimentación. Algo que nunca hubiera sido posible sin liberarnos del pensamiento mágico-religioso para dar paso al pensamiento crítico.
+
+..  thumbnail:: jesus_astronomia.jpg
+    :class: align-right
+
+
+Para aquellos primitivos escribientes que supuestamente recibían el mensaje de "Dios", la Tierra era plana, el Sol giraba en torno a ella y éramos el centro de todo el universo. Los judíos del siglo primero, incluido Jesús, concebían un universo de tres niveles: la Tierra, como una superficie plana y fija, estaba al centro; debajo el inframundo, donde residían los muertos, y encima el cielo, una gigantesca cúpula sólida llamada "firmamento", creada por "Dios" para separar las aguas inferiores de las superiores ({{% biblia "Génesis 1:6-8" DHH %}}). Y los astros no eran concebidos como mundos distantes: el Sol y la Luna eran dos grandes lumbreras colocadas por "Dios" para iluminar la Tierra y regular los días, las estaciones y los años ({{% biblia "Génesis 1:14-18" DHH %}}). Y las estrellas eran luces más pequeñas incrustadas en el domo.
+
+El hecho de que Jesús compartía esta visión, se evidencia en los Evangelios, cuando anuncia a sus discípulos su regreso (que todavía sus seguidores están esperando) antes de que pasara aquella generación de principios del siglo primero ({{% biblia "Marcos 13:30, Mateo 24:34, Lucas 21:32" DHH %}}). Los atemorizó advirtiéndoles que para aquellos días desastrosos que se avecinaban, después de aquella "mortificación por la que pasaría la humanidad", habría "señales" en el sol, la luna y las estrellas: "el sol se oscurecerá, y la luna no dará su resplandor, y las estrellas caerán del cielo..." ({{% biblia "Mateo 24:29" DHH %}}).
+
+¡Un momento! ¿El sol se oscurecerá? ¿Las estrellas caerán del cielo? ¿Tenían alguna idea Jesús o sus redactores de lo que estaban diciendo? –-Obviamente, el versículo refleja el nivel de conocimientos que tenía la gente de aquella época, al menos entre el pueblo judío. Para ellos el sol y la luna simplemente podían oscurecer súbitamente (como quien apaga una lámpara), y las estrellas podían desprenderse del firmamento para caer sobre la Tierra, como si se tratara de simples luminarias colgando de la bóveda celeste. Y eso para ellos no representaba ninguna tragedia astronómica tan grande como para que el planeta siguiera funcionando una vez instaurado el nuevo gobierno del Mesías.
+
+Hoy, gracias a la ciencia y al pensamiento crítico libre de dioses y religiones, sabemos que una estrella del tamaño de nuestro Sol tarda en total 10 mil millones de años en apagarse (y le quedan todavía unos 4500 millones de años); pero estrellas enanas tardan muchísimo más. Y sabemos que bastó un meteorito de apenas 10 o 15 km de diámetro, para exterminar a todos los dinosaurios no aviares y casi toda la vida terrestre hace unos 66 millones de años. Y tan sólo la estrella más próxima (pequeñísima en comparación a otras), nuestro Sol, tiene aproximadamente 1,39 millones de kilómetros de diámetro, unas 109 veces más grande que la Tierra. ¿Cómo podría algo así caer sobre la Tierra?
+
+Pero Jesús y sus coterráneos (y hasta su mismo Padre celestial) creían que las estrellas eran pequeñas lámparas suspendidas sobre nuestras cabezas, no gigantescas esferas de plasma, algunas muchísimo mayores que el Sol. E ignoraban que están a distancias inconcebibles. Ellos creían que todas se encuentran más o menos a la misma distancia de la Tierra, por lo que podrían caer sobre nuestro planeta prácticamente al mismo tiempo, o con segundos de diferencia. Sin embargo, simplemente el Sol se encuentra a una distancia media de 150 millones de kilómetros, por lo que tardaría unos ocho minutos y veinte segundos en colisionar contra nosotros si se desplazara a la velocidad de la luz; pero la siguiente estrella más cercana, la Proxima Centauri, se encuentra a unos 40 billones de kilómetros de la Tierra, por lo que tardaría unos 4 años y tres meses en alcanzar nuestro planeta, viajando a la velocidad de la luz.
+
+Así que, una estrella que cayera sobre la Tierra (o más bien colisionara contra la Tierra) no sería una pequeña luminaria que provocaría una catástrofe pasajera. Hasta un acercamiento estelar relativamente distante podría destruir nuestro sistema planetario entero.
+
+Evidentemente, {{% biblia "Mateo 24:29" DHH %}} repite la visión apocalíptica judía, particularmente imágenes presentes en {{% biblia "Isaías 13:10; 34:4" DHH %}}. El oscurecimiento de los astros y la conmoción del cielo eran para ellos consecuencias del derrumbe del orden existente y una supuesta intervención divina. El problema es insistir en que "la palabra de Dios" es perfecta y no contradice en absoluto la ciencia y la realidad.
+
+Además, según Jesús y quienes redactaron la Biblia, el sol, la luna y las estrellas, pueden detenerse sin ningún problema. Según ellos, es completamente posible que un astro se mueva arbitrariamente o simplemente se detenga, desafiando todas las leyes físicas y astronómicas, sin causar ninguna catástrofe ({{% biblia "Mateo 2:9" DHH %}}). Para ellos, hasta nuestro Sol y nuestra luna llegaron a detenerse (o habrán sido más bien la Tierra y la luna), cumpliendo las órdenes de un sujeto que tenía buena relación con Yahvé, sólo para que este dios y su "pueblo elegido" pudieran vengarse de sus enemigos en una de las sanguinarias batallas en que peleaban juntos ({{% biblia "Josué 10:12-14" DHH %}}). Obviamente, esto también significa que según la "Palabra de Dios", el Sol es el que gira alrededor de la Tierra y no a la inversa (motivo por el que condenaron a Galileo a prisión domiciliara perpetua).
+
+Pero, ¿cómo podría haber sabido todo esto Jesús? Las descripciones bíblicas claramente reflejan el nivel de conocimientos que tenía la gente de aquella época, al menos entre los judíos, quienes ni soñaban con tener los conocimientos astronómicos de los griegos o de los babilonios, capaces estos últimos de calcular las posiciones y movimiento de los astros desde cinco siglos antes. Cuando los judíos estuvieron exiliados en Babilonia unos 600 años antes de que supuestamente apareciera Jesús, no habían sido elaboradas a orillas del río Éufrates las tablillas de arcilla que contenían estos conocimientos, y que datan de unos cien años después.
+
+Pero lo que aquí cuestionamos es que, si la Biblia es presentada como palabra directa, perfecta e infalible del creador del universo, ¿por qué contiene una cosmología tan obsoleta y absurda? ¿Y dado su deficiente nivel de conocimientos, por qué deberíamos considerar que Jesús es "Dios" y participó en la creación del universo? ({{% biblia "Juan 1:3; 10:30" DHH %}}).
+
+[Godless Freeman]
+
+
