@@ -1,0 +1,39 @@
+.. author: Iván Gonzáles Mairena
+.. title: Elías: otro personaje que subió al cielo y que todavía esperan su regreso
+.. date: 2026-12-05 11:30:03+00:00
+.. category: Examinando las religiones
+.. type: exrel
+.. link: https://www.facebook.com/1581235977384472/posts/1617210930453643
+.. description: Entre los años 870 y 860 a.e.c., Acab, séptimo monarca del norteño Reino de Israel, decidió casarse con la princesa fenicia Jezabel, hija del rey de Tiro, quien introdujo entre los israelitas el culto al dios Baal. Esto causó conmoción, al interpretarse como una afrenta a Yahvé, dios oficial del estado. Surge entonces entre los israelitas el profeta Elías, amenazando con una sequía como castigo de Yahvé ({{% biblia "1 Reyes 17:1" DHH %}}) por aquella grave falta cometida por Acab y su esposa.
+
+
+.. class:: primera
+
+Entre los años 870 y 860 a.e.c., Acab, séptimo monarca del norteño Reino de Israel, decidió casarse con la princesa fenicia Jezabel, hija del rey de Tiro, quien introdujo entre los israelitas el culto al dios Baal. Esto causó conmoción, al interpretarse como una afrenta a Yahvé, dios oficial del estado. Surge entonces entre los israelitas el profeta Elías, amenazando con una sequía como castigo de Yahvé ({{% biblia "1 Reyes 17:1" DHH %}}) por aquella grave falta cometida por Acab y su esposa.
+
+..  thumbnail:: elias.jpg
+    :class: align-right
+
+
+La existencia de Acab está sólidamente respaldada por fuentes arqueológicas, así como la presencia de cultos religiosos diversos en la región. Hay además una pieza con una inscripción, popularmente conocida como "Sello de Jezabel", pero su identificación con la esposa de Acab es discutida, además de que no procede de una excavación arqueológica certificada, sino de una colección privada. Sin embargo, no hay prueba alguna de la existencia de Elías, de quien no se tiene ninguna inscripción, documento independiente o hallazgo arqueológico. No obstante, el hecho de que la Biblia describa acontecimientos en un contexto histórico comprobable, no significa que sus personajes y episodios sean igualmente históricos.
+
+Para entonces se creía en sujetos llamados "profetas", quienes afirmaban recibir mensajes o revelaciones de su divinidad para ser transmitidas a su pueblo, generalmente adelantándose a los acontecimientos e interpretando supuestas señales sobrenaturales. Como presuntos voceros de la divinidad, eran muy respetados por su pueblo. Obviamente, al no existir las divinidades, tampoco existen verdaderos "profetas", por lo que de quienes así se autodenominan sólo podrían esperarse dos cosas: que realmente crean escuchar la voz de su dios, en cuyo caso requerirían de una evaluación psiquiátrica, o que se lo hayan inventado para obtener autoridad e influencia sobre los demás.
+
+Pero esa creencia en "profetas" no es exclusiva de judíos, cristianos y musulmanes. En el antiguo Oriente Próximo era una idea generalizada, y no era extraño que profetas de diferentes dioses compitieran para demostrar cuál era la deidad verdadera o la más poderosa, tal como lo describe el relato bíblico de Elías, entre unos representantes de Baal y el de Yahvé ({{% biblia "1 Reyes 18:20-39" DHH %}}).
+Resulta que la sequía anunciada por Elías ocurrió y duró tres años ({{% biblia "1 Reyes 18:1" DHH %}}), y para demostrar la supremacía de Yahvé sobre Baal, Elías convocó a todo el pueblo y a 450 profetas de Baal en el monte Carmelo, a un concurso de "milagros" ({{% biblia "1 Reyes 18:22" DHH %}}). Elías desafió a sus adversarios que cada grupo consiguiera que su respectiva divinidad hiciera descender fuego del cielo sobre el sacrificio de un buey que prepararon en un altar.
+
+Los profetas de Baal clamaron a su dios toda la mañana, danzando alrededor del altar, cortándose con cuchillos hasta sangrar, sin ningún resultado, mientras Elías se burlaba de ellos. Ya por la tarde Elías, después de cavar una zanja alrededor de la ofrenda y de echarle abundante agua para descartar cualquier truco, simplemente oró a Yahvé y cayó fuego del cielo consumiendo el sacrificio ({{% biblia "1 Reyes 18:22-39" DHH %}}).
+
+No conforme con haber humillado a sus adversarios (profetas como él), Elías ordenó capturarlos y conducirlos al torrente de Cisón, donde fueron ejecutados ({{% biblia "1 Reyes 18:40" DHH %}}). Así, un personaje que sería portavoz de Yahvé, termina provocando aquella masacre de adversarios religiosos por pura competencia. Se trató en realidad de una rivalidad entre promotores de dos deidades del antiguo Oriente Próximo: Baal, dios principal del culto activo en Canaán, y Yahvé, un dios que no nació en Canaán sino en las regiones desérticas del sur, pero que fue integrado al panteón local como uno de los hijos de El (el dios cananeo supremo), con quien siglos después terminaría fusionándose. Pero como sea, estamos ante una manifestación de fanatismo religioso y violencia, legitimada por los redactores de la Biblia.
+
+Se dice que después de la ejecución de los profetas de Baal, Elías subió a la cumbre del Carmelo a insistir en oración siete veces, hasta que apareció la primera nube y comenzó a llover ({{% biblia "1 Reyes 18:42-44" DHH %}}). Hoy sabemos que, contrario al pensamiento mágico-supersticioso, no existe ninguna relación causal entre oraciones o palabras y los fenómenos atmosféricos, que por supuesto, los redactores bíblicos no tenían la menor noción de cómo funcionaban. Esos rituales de danzas, números mágicos y oraciones para hacer llover, sólo nos recuerdan a las palomas supersticiosas de B. F. Skinner (de 1948), que giraban sobre sí mismas, balanceaban la cabeza o agitaban las alas, esperando con eso recibir un alimento que independientemente recibían. Hoy sabemos que aquella sequía, el fuego celestial y la lluvia posterior (1 Reyes 17:1; 18:41-45), no constituyen demostraciones históricas de intervenciones sobrenaturales.
+
+Sin embargo, la leyenda no termina allí. Según {{% biblia "2 Reyes 2:1-11" DHH %}}, Elías no habría experimentado la muerte, sino que habría sido trasladado en su cuerpo físico directamente al cielo en un torbellino. Y a partir de esto surgió la creencia de que continuaba vivo en algún lugar, de donde un día regresaría a la Tierra. Una expectativa que en el judaísmo adquirió importancia por la profecía de Malaquías, que anunció su regreso antes del llamado día de Yahvé ({{% biblia "Malaquías 4:5" DHH %}}). Y con el tiempo, se desarrolló también la creencia de que Elías sería el precursor del Mesías.
+
+Pero lo verdaderamente llamativo es que esta absurda creencia llegó hasta el cristianismo. Unos nueve siglos después de la época en que supuestamente vivió Elías, los evangelios todavía reflejaban la expectativa de su regreso. Cuando los discípulos preguntaron a Jesús por qué los escribas decían que Elías debía venir antes que el Mesías, Jesús respondió diciéndoles que Elías ya había regresado, insinuando que era Juan el Bautista ({{% biblia "Marcos 9:11-13; Mateo 17:10-11" DHH %}}). Es decir, hasta los propios evangelios presentan a Jesús participando de esta creencia sin sentido. Una elaboración mitológica que terminó incorporándose a las expectativas mesiánicas judías y cristianas, y que hasta el mismo Jesús creyó verdadera.
+
+Los judíos, por su parte, siguen esperando el regreso de Elías. Durante la Pascua colocan en la mesa una copa especial llena de vino llamada "Copa de Elías". Y en un momento de la noche, abren la puerta de la casa para invitarlo simbólicamente a entrar. Y cuando practican la circuncisión, colocan una silla vacía decorada, conocida como la "Silla de Elías", bajo la creencia de que el profeta asiste "espiritualmente" a la ceremonia. Asimismo, al final del Shabat (Havdalá), cantan himnos pidiendo que Elías aparezca pronto junto con el Mesías. Y en el Talmud, cuando los rabinos no logran resolver un debate complejo sobre la Torá, dejan el asunto pendiente para cuando llegue Elías y aclare las dudas.
+
+[Godless Freeman]
+
+
