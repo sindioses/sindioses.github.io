@@ -111,7 +111,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/archive.html</loc>
-  <lastmod>2026-12-03T13:34:00Z</lastmod>
+  <lastmod>2026-12-07T23:18:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/cartas/</loc>
@@ -723,7 +723,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/categories/cat_afirmaciones-de-los-creacionistas.html</loc>
-  <lastmod>2026-12-03T13:35:00Z</lastmod>
+  <lastmod>2026-12-07T23:34:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/categories/cat_cartas-de-la-edad-media.html</loc>
@@ -735,11 +735,11 @@
  </url>
  <url>
   <loc>http://sindioses.org/categories/cat_escepticismo.html</loc>
-  <lastmod>2026-12-03T13:34:00Z</lastmod>
+  <lastmod>2026-12-07T23:19:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/categories/cat_examinando-las-religiones.html</loc>
-  <lastmod>2026-12-03T13:34:00Z</lastmod>
+  <lastmod>2026-12-07T23:22:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/categories/cat_hidden.html</loc>
@@ -771,7 +771,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/categories/cat_sociedad-y-religion.html</loc>
-  <lastmod>2026-12-03T13:34:00Z</lastmod>
+  <lastmod>2026-12-07T23:34:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/categories/cat_traducciones-de-james-randi.html</loc>
@@ -1187,7 +1187,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/categories/creacionismo.html</loc>
-  <lastmod>2026-12-03T13:35:00Z</lastmod>
+  <lastmod>2026-12-07T23:34:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/categories/creencias.html</loc>
@@ -4499,7 +4499,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/cienciaorigenes/indiceac/lista.html</loc>
-  <lastmod>2026-12-03T13:35:00Z</lastmod>
+  <lastmod>2026-12-07T23:34:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/cienciaorigenes/intdesign.html</loc>
@@ -5103,7 +5103,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/escepticismo/</loc>
-  <lastmod>2026-12-03T13:36:00Z</lastmod>
+  <lastmod>2026-12-07T23:19:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/escepticismo/actitud.html</loc>
@@ -5119,7 +5119,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/escepticismo/agua_biblia_vs_ciencia.html</loc>
-  <lastmod>2026-12-03T13:36:00Z</lastmod>
+  <lastmod>2026-12-07T23:19:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/escepticismo/agujeros_gusano.html</loc>
@@ -5192,6 +5192,10 @@
  <url>
   <loc>http://sindioses.org/escepticismo/cuentos_hadas.html</loc>
   <lastmod>2026-11-20T21:15:00Z</lastmod>
+ </url>
+ <url>
+  <loc>http://sindioses.org/escepticismo/culpa_manipulacion.html</loc>
+  <lastmod>2026-12-07T23:19:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/escepticismo/culturasinciencia.html</loc>
@@ -5288,6 +5292,10 @@
  <url>
   <loc>http://sindioses.org/escepticismo/humano_perfecto.html</loc>
   <lastmod>2026-12-02T14:47:00Z</lastmod>
+ </url>
+ <url>
+  <loc>http://sindioses.org/escepticismo/ia_dios.html</loc>
+  <lastmod>2026-12-07T23:19:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/escepticismo/ilusionastrologia.html</loc>
@@ -5431,7 +5439,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/examenreligiones/</loc>
-  <lastmod>2026-12-03T13:36:00Z</lastmod>
+  <lastmod>2026-12-07T23:19:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/examenreligiones/10mandamientos.html</loc>
@@ -5635,7 +5643,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/examenreligiones/cristianos_condenan_magia.html</loc>
-  <lastmod>2026-12-03T13:36:00Z</lastmod>
+  <lastmod>2026-12-07T23:19:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/examenreligiones/cruz_tortura_simbolo.html</loc>
@@ -5754,6 +5762,10 @@
   <lastmod>2026-11-15T22:34:00Z</lastmod>
  </url>
  <url>
+  <loc>http://sindioses.org/examenreligiones/elias.html</loc>
+  <lastmod>2026-12-07T23:19:00Z</lastmod>
+ </url>
+ <url>
   <loc>http://sindioses.org/examenreligiones/enhonoraeinstein.html</loc>
   <lastmod>2026-11-15T22:33:00Z</lastmod>
  </url>
@@ -5804,6 +5816,10 @@
  <url>
   <loc>http://sindioses.org/examenreligiones/estudios-camellos.html</loc>
   <lastmod>2026-11-15T22:33:00Z</lastmod>
+ </url>
+ <url>
+  <loc>http://sindioses.org/examenreligiones/evangelio_marcos.html</loc>
+  <lastmod>2026-12-07T23:22:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/examenreligiones/evangeliomelgibson.html</loc>
@@ -8107,7 +8123,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/principal.html</loc>
-  <lastmod>2026-12-03T14:42:00Z</lastmod>
+  <lastmod>2026-12-07T23:34:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/quienessomos.html</loc>
@@ -9399,7 +9415,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/sociedad/</loc>
-  <lastmod>2026-12-03T13:36:00Z</lastmod>
+  <lastmod>2026-12-07T23:19:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/sociedad/3bandos.html</loc>
@@ -9587,7 +9603,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/sociedad/cristianos_minoria.html</loc>
-  <lastmod>2026-12-03T13:36:00Z</lastmod>
+  <lastmod>2026-12-07T23:19:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/sociedad/criticaislam.html</loc>
@@ -9855,7 +9871,7 @@
  </url>
  <url>
   <loc>http://sindioses.org/sociedad/icar_latam.html</loc>
-  <lastmod>2026-12-03T13:36:00Z</lastmod>
+  <lastmod>2026-12-07T23:19:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/sociedad/iglesia_anglicana.html</loc>
@@ -9952,6 +9968,10 @@
  <url>
   <loc>http://sindioses.org/sociedad/machismoislam.html</loc>
   <lastmod>2026-11-15T22:34:00Z</lastmod>
+ </url>
+ <url>
+  <loc>http://sindioses.org/sociedad/maldicion_familiar.html</loc>
+  <lastmod>2026-12-07T23:34:00Z</lastmod>
  </url>
  <url>
   <loc>http://sindioses.org/sociedad/manifiestosecular.html</loc>
